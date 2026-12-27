@@ -1,0 +1,17 @@
+MediaBoxParser — sample media provenance
+
+Flower footage: MDN interactive-examples, cc0-videos/flower.mp4 (CC0 1.0 Universal).
+Upstream: https://github.com/mdn/interactive-examples/tree/main/live-examples/media/cc0-videos
+Media: https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4
+Dedication: https://creativecommons.org/publicdomain/zero/1.0/
+
+flower.mp4: unmodified flower video with original audio.
+flower.h264: AVC picture stream from flower.mp4, repackaged as Annex B.
+flower.h265: HEVC transcode of the first two seconds, resized to 480x270.
+flower-160x90-i420.yuv: all 150 frames at 160x90, packed planar 8-bit I420, limited-range BT.601 matrix.
+flower-poster.jpg: still extracted from the flower footage.
+flower-preview.webm, avc-preview.webm, hevc-preview.webm: browser playback references derived from the same footage. Their bytes are not used for MP4/Annex B inspection.
+
+lab-signal.mp4 and lab-preview.webm: synthetic test signal and playback reference made for this project. To the extent the project author owns any rights in this generated media, these two fixtures are offered under CC0 1.0 Universal as well.
+
+The MIT License covers the application code, not the upstream footage. Neither the code license nor the media notice grants third-party codec patent rights. No FFmpeg, ffprobe or third-party codec binaries are included in the application.

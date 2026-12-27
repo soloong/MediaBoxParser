@@ -1,0 +1,10 @@
+# Raw video fixtures must not undergo text conversion on any platform.
+*.yuv binary
+*.h264 binary
+*.h265 binary
+*.mp4 binary
+*.webm binary
+*.jpg binary
+*.html text eol=lf
+*.js text eol=lf
+*.py text eol=lf
